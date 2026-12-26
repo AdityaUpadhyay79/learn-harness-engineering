@@ -3,7 +3,7 @@
     <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/readme/harness-wordmark-compact-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/readme/harness-wordmark-compact.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/harness-wordmark-dark.svg">
-    <img src="assets/readme/harness-wordmark.svg" alt="Learn Harness Engineering" width="880">
+    <img src="assets/readme/harness-wordmark.svg" alt="Learn Harness Engineering" width="800">
   </picture>
 </h1>
 
